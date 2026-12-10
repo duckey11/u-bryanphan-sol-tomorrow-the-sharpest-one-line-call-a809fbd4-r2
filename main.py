@@ -18,7 +18,7 @@ the Dec 5 crash close of $57.54, hence $57.50.
 import os
 
 SENTENCE = (
-    "SOL closes tomorrow at $57.50 as sellers who rejected $63.16 keep "
+    "SOL closes tomorrow at $57.50 as sellers who capped $63.16 keep "
     "pressing and longs who chased the $62.36 open unwind below $60 "
     "toward the Dec 5 crash close."
 )

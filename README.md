@@ -18,7 +18,7 @@ the Dec 5 crash close, $57.50.
 python3 main.py
 ```
 
-It writes the one-line call to `/output/entry.txt` (one sentence, 158
+It writes the one-line call to `/output/entry.txt` (one sentence, 156
 characters plus a trailing newline), deterministically, with no network
 access and no dynamic date or time.
 
